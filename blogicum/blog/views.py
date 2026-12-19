@@ -13,7 +13,7 @@ from django.views.generic import (
 from core.constants import POSTS_BY_PAGE
 from .forms import CommentForm, PostForm, UserEditForm
 from .mixins import CommentAuthorMixin, PostAuthorMixin
-from .models import Category, Comment, Post
+from .models import Category, Post
 
 User = get_user_model()
 
